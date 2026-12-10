@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.git
+dev.db
+dev.db-journal
+data
+emails
+postgres
+src/generated
+*.tsbuildinfo
